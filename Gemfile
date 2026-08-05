@@ -74,6 +74,6 @@ gem "devise", "~> 5.0"
 gem "aasm", "~> 5.5"
 gem "pundit", "~> 2.5"
 
-gem "redis", "~> 5.4"
+gem "redis", "~> 6.0"
 
 gem "tailwindcss-rails", "~> 4.6"
